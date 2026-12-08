@@ -1,0 +1,16 @@
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Windows system files
+Thumbs.db
+Desktop.ini
+
+# Power BI temporary and backup files
+~$*.pbix
+*.pbit
+
+# Editor settings
+.vscode/
